@@ -1,0 +1,46 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: 0;
+}
+
+.navPar{
+  background-color: white;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 5px -1px 10px 0px #dfdfdf;
+}
+
+.navPar .text {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 50dvw;
+}
+
+.navPar .loInOrLogUp {
+  width: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} 
+
+.navPar .loInOrLogUp button {
+  color: hsl(257, 7%, 63%);
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 100px;
+  background-color: #f0f8ff00;
+  font-weight: 500;
+  transition: all 0.5s ease;
+}
+
+
+.navPar .loInOrLogUp button:hover {
+  color: white;
+  background-color: hsl(180, 66%, 49%);
+
+}
