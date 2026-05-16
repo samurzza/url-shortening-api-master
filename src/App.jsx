@@ -1,5 +1,7 @@
-import { useState } from 'react'
+// import { useState } from 'react'
 import './App.css'
+import NavPar from './component/navPar'
+import ContentOne from './component/contentOne'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -7,19 +9,15 @@ function App() {
 
   return (
     <>
-      <div className="navPar">
-        <div className="text">
-          <img src="../images/logo.svg" alt="" />
-          <p>Featurest</p>
-          <p>Pricing</p>
-          <p>Resources</p>
-        </div>
+    <div className="grid" >
+      {/* nav par */}
+        <NavPar />
+      {/* nav par */}
+      
+        
+      <ContentOne />
 
-        <div className="loInOrLogUp">
-          <button>LoiIn</button>
-          <button>Login Up</button>
-        </div>
-      </div>
+    </div>
     </>
   )
 }
