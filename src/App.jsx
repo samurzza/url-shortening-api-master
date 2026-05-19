@@ -2,6 +2,7 @@
 import './App.css'
 import NavPar from './component/navPar'
 import ContentOne from './component/contentOne'
+import LinkIput from './component/linkInput'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -14,9 +15,13 @@ function App() {
         <NavPar />
       {/* nav par */}
       
-        
+      {/* contet */}
       <ContentOne />
+      {/* contet */}
 
+      <LinkIput />
+
+      <span className='grae'></span>
     </div>
     </>
   )
